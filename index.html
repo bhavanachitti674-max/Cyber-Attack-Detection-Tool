@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>CyberSense</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>CyberSense</h1>
+  <p>User Behavior Based Threat Awareness Tool</p>
+</header>
+
+<div class="container">
+
+  <div class="card">
+    <h2>User Activity Panel</h2>
+    <button onclick="recordAction()">Perform Action</button>
+    <p id="count">Actions: 0</p>
+  </div>
+
+  <div class="card">
+    <h2>Security Status</h2>
+    <p id="status">Normal Behavior Detected</p>
+  </div>
+
+  <div class="card">
+    <h2>Security Tips</h2>
+    <p id="tip">Use strong passwords</p>
+  </div>
+
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
